@@ -55,7 +55,7 @@ toolkit). Inspired by [paul-aviles/NVIDIA-DGX-Spark-Dashboard](https://github.co
 ### Homebrew (macOS & Linux)
 
 ```bash
-brew install galaxy-io/tap/sparktop
+brew install --cask galaxy-io/tap/sparktop
 ```
 
 ### go install
